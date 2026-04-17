@@ -1,0 +1,35 @@
+first create the role manually 
+1 USER
+2 provider
+3 ADMIN
+
+
+
+in user app we have 2 dashbards one for user and and second for provider
+
+adminal-panel responsible for ony admin 
+
+
+first create the services then it will be visisble to all
+
+in postman 
+
+i have configured the environmental variable 
+token for admin
+user_token for user
+provider_token for provider
+
+
+--------------------------
+
+server backend
+user-app for user and provider
+admin-panel for panel
+
+
+simple command for run for both 
+
+npm run dev 
+npm run dev 
+npm run dev 
+
